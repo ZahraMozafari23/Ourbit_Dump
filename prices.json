@@ -4570,5 +4570,9 @@
   "KYO_USDT": {
     "peak": 0.0,
     "alerted": false
+  },
+  "ICE_USDT": {
+    "peak": 0.0,
+    "alerted": false
   }
 }
