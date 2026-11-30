@@ -4578,5 +4578,9 @@
   "NAIWA_USDT": {
     "peak": 0.0,
     "alerted": false
+  },
+  "MQX_USDT": {
+    "peak": 0.0,
+    "alerted": false
   }
 }
