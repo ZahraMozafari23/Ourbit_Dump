@@ -4582,5 +4582,9 @@
   "MQX_USDT": {
     "peak": 0.0,
     "alerted": false
+  },
+  "ANTON_USDT": {
+    "peak": 0.0,
+    "alerted": false
   }
 }
