@@ -4586,5 +4586,9 @@
   "ANTON_USDT": {
     "peak": 0.0,
     "alerted": false
+  },
+  "UNSEEN_USDT": {
+    "peak": 0.0,
+    "alerted": false
   }
 }
