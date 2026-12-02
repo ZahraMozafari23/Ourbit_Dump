@@ -4590,5 +4590,9 @@
   "UNSEEN_USDT": {
     "peak": 0.0,
     "alerted": false
+  },
+  "STOXES_USDT": {
+    "peak": 0.0,
+    "alerted": false
   }
 }
