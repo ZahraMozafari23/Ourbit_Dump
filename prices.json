@@ -105,7 +105,7 @@
   },
   "EVAA_USDT": {
     "peak": 0.9018,
-    "alerted": true
+    "alerted": false
   },
   "UNHON_USDT": {
     "peak": 440.75,
@@ -4565,11 +4565,11 @@
   },
   "LIQUIDV_USDT": {
     "peak": 0.0,
-    "alerted": true
+    "alerted": false
   },
   "KYO_USDT": {
     "peak": 0.0,
-    "alerted": true
+    "alerted": false
   },
   "ICE_USDT": {
     "peak": 0.0,
@@ -4589,7 +4589,7 @@
   },
   "UNSEEN_USDT": {
     "peak": 0.0,
-    "alerted": true
+    "alerted": false
   },
   "STOXES_USDT": {
     "peak": 0.0,
