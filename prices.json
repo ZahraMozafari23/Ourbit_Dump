@@ -1861,7 +1861,7 @@
   },
   "SIREN_USDT": {
     "peak": 0.03639,
-    "alerted": true
+    "alerted": false
   },
   "JELLYJELLY_USDT": {
     "peak": 0.054075,
