@@ -105,7 +105,7 @@
   },
   "EVAA_USDT": {
     "peak": 0.9018,
-    "alerted": true
+    "alerted": false
   },
   "UNHON_USDT": {
     "peak": 440.75,
@@ -2965,7 +2965,7 @@
   },
   "JCT_USDT": {
     "peak": 0.003957,
-    "alerted": true
+    "alerted": false
   },
   "PYBOBO_USDT": {
     "peak": 0.0006456,
@@ -4373,7 +4373,7 @@
   },
   "QCAT_USDT": {
     "peak": 0.0,
-    "alerted": true
+    "alerted": false
   },
   "SAUCE_USDT": {
     "peak": 0.0,
