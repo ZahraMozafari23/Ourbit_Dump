@@ -4614,5 +4614,13 @@
   "BDM_USDT": {
     "peak": 0.0,
     "alerted": false
+  },
+  "PMM_USDT": {
+    "peak": 21.75,
+    "alerted": false
+  },
+  "IDNG_USDT": {
+    "peak": 0.0,
+    "alerted": false
   }
 }
