@@ -4622,5 +4622,9 @@
   "IDNG_USDT": {
     "peak": 0.0,
     "alerted": false
+  },
+  "ETCHY_USDT": {
+    "peak": 0.003585,
+    "alerted": false
   }
 }
