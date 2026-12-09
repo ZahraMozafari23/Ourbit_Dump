@@ -4626,5 +4626,13 @@
   "ETCHY_USDT": {
     "peak": 0.003585,
     "alerted": false
+  },
+  "CLAWDE_USDT": {
+    "peak": 0.001483,
+    "alerted": false
+  },
+  "STRN_USDT": {
+    "peak": 0.1058,
+    "alerted": false
   }
 }
