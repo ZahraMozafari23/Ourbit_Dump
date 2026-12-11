@@ -4557,7 +4557,7 @@
   },
   "CORA_USDT": {
     "peak": 0.0,
-    "alerted": false
+    "alerted": true
   },
   "MONTRA_USDT": {
     "peak": 0.0,
@@ -4637,6 +4637,14 @@
   },
   "COSTON_USDT": {
     "peak": 1102.64,
+    "alerted": false
+  },
+  "PREDICT_USDT": {
+    "peak": 0.8118,
+    "alerted": false
+  },
+  "PUNCH_USDT": {
+    "peak": 0.003697,
     "alerted": false
   }
 }
