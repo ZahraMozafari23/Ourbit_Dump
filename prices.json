@@ -4646,5 +4646,9 @@
   "PUNCH_USDT": {
     "peak": 0.003697,
     "alerted": false
+  },
+  "SLC_USDT": {
+    "peak": 0.0004927,
+    "alerted": false
   }
 }
