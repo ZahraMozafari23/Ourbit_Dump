@@ -2293,7 +2293,7 @@
   },
   "LYN_USDT": {
     "peak": 0.03585,
-    "alerted": true
+    "alerted": false
   },
   "MYX_USDT": {
     "peak": 0.07866,
@@ -2805,7 +2805,7 @@
   },
   "EDEN_USDT": {
     "peak": 0.04335,
-    "alerted": true
+    "alerted": false
   },
   "USDQ_USDC": {
     "peak": 1.0008,
@@ -3049,7 +3049,7 @@
   },
   "GUA_USDT": {
     "peak": 0.053415,
-    "alerted": true
+    "alerted": false
   },
   "MAGIC_USDT": {
     "peak": 0.04256,
@@ -4653,6 +4653,14 @@
   },
   "CLORE_USDT": {
     "peak": 0.001492,
+    "alerted": false
+  },
+  "BROK_USDT": {
+    "peak": 0.001083,
+    "alerted": false
+  },
+  "AGENC_USDT": {
+    "peak": 0.005499,
     "alerted": false
   }
 }
