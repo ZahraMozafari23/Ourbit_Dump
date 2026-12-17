@@ -2293,7 +2293,7 @@
   },
   "LYN_USDT": {
     "peak": 0.03585,
-    "alerted": true
+    "alerted": false
   },
   "MYX_USDT": {
     "peak": 0.07866,
@@ -3049,7 +3049,7 @@
   },
   "GUA_USDT": {
     "peak": 0.053415,
-    "alerted": true
+    "alerted": false
   },
   "MAGIC_USDT": {
     "peak": 0.04256,
