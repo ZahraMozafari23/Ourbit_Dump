@@ -1429,7 +1429,7 @@
   },
   "DAG_USDT": {
     "peak": 0.008054,
-    "alerted": false
+    "alerted": true
   },
   "BTC_USDT": {
     "peak": 64324.0,
@@ -4373,7 +4373,7 @@
   },
   "QCAT_USDT": {
     "peak": 0.0,
-    "alerted": true
+    "alerted": false
   },
   "SAUCE_USDT": {
     "peak": 0.0,
