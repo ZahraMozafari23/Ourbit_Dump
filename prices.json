@@ -1429,7 +1429,7 @@
   },
   "DAG_USDT": {
     "peak": 0.008054,
-    "alerted": true
+    "alerted": false
   },
   "BTC_USDT": {
     "peak": 64324.0,
