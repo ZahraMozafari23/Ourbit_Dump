@@ -1865,7 +1865,7 @@
   },
   "JELLYJELLY_USDT": {
     "peak": 0.054075,
-    "alerted": false
+    "alerted": true
   },
   "LPT_USDT": {
     "peak": 1.51,
