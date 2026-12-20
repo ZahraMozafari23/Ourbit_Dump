@@ -4666,5 +4666,9 @@
   "GEN_USDT": {
     "peak": 0.02902,
     "alerted": false
+  },
+  "SHANMIANMIAN_USDT": {
+    "peak": 0.003843,
+    "alerted": false
   }
 }
