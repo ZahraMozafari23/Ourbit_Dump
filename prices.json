@@ -2789,7 +2789,7 @@
   },
   "SURPLUS_USDT": {
     "peak": 3.796e-05,
-    "alerted": false
+    "alerted": true
   },
   "AIOZ_USDT": {
     "peak": 0.0507,
