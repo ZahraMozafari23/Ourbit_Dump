@@ -33,7 +33,7 @@
   },
   "BTW_USDT": {
     "peak": 0.061314,
-    "alerted": false
+    "alerted": true
   },
   "FLUID_USDT": {
     "peak": 1.0602,
