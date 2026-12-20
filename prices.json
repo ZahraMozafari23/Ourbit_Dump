@@ -33,7 +33,7 @@
   },
   "BTW_USDT": {
     "peak": 0.061314,
-    "alerted": true
+    "alerted": false
   },
   "FLUID_USDT": {
     "peak": 1.0602,
@@ -1865,7 +1865,7 @@
   },
   "JELLYJELLY_USDT": {
     "peak": 0.054075,
-    "alerted": true
+    "alerted": false
   },
   "LPT_USDT": {
     "peak": 1.51,
