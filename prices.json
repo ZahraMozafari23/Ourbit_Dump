@@ -445,7 +445,7 @@
   },
   "SHRD_USDT": {
     "peak": 0.04239,
-    "alerted": true
+    "alerted": false
   },
   "WOJAK_USDT": {
     "peak": 5.754e-08,
@@ -4373,7 +4373,7 @@
   },
   "QCAT_USDT": {
     "peak": 0.0,
-    "alerted": true
+    "alerted": false
   },
   "SAUCE_USDT": {
     "peak": 0.0,
