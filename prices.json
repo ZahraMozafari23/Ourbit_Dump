@@ -4670,5 +4670,21 @@
   "SHANMIANMIAN_USDT": {
     "peak": 0.003843,
     "alerted": false
+  },
+  "HKT_USDT": {
+    "peak": 0.006779,
+    "alerted": false
+  },
+  "ZFI_USDT": {
+    "peak": 0.03024,
+    "alerted": false
+  },
+  "SKYNET_USDT": {
+    "peak": 0.005486,
+    "alerted": false
+  },
+  "SENTRY_USDT": {
+    "peak": 0.004926,
+    "alerted": false
   }
 }
