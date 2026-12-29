@@ -2961,7 +2961,7 @@
   },
   "QFI_USDT": {
     "peak": 63.84,
-    "alerted": false
+    "alerted": true
   },
   "JCT_USDT": {
     "peak": 0.003957,
@@ -4557,7 +4557,7 @@
   },
   "CORA_USDT": {
     "peak": 0.0,
-    "alerted": false
+    "alerted": true
   },
   "MONTRA_USDT": {
     "peak": 0.0,
@@ -4617,7 +4617,7 @@
   },
   "PMM_USDT": {
     "peak": 21.75,
-    "alerted": false
+    "alerted": true
   },
   "IDNG_USDT": {
     "peak": 0.0,
